@@ -1,13 +1,13 @@
 # GBA sweep 1 — URL plan
 
-**152 URLs** in `urls-sweep1.txt` (format `<IATA> <ECO|BIZ> <2D1N|3D2N|OW-OUT|OW-BACK> <depart> <return|-> <url>`).
+**136 URLs** in `urls-sweep1.txt` (format `<IATA> <ECO|BIZ> <2D1N|3D2N|OW-OUT|OW-BACK> <depart> <return|-> <url>`).
 
 | City | ECO 2D1N | ECO OW-OUT | ECO OW-BACK | ECO 3D2N | BIZ 2D1N | BIZ 3D2N | Total |
 |---|---|---|---|---|---|---|---|
-| HKG | 11 | 0 | 0 | 13 | 6 | 7 | 37 |
-| CAN | 11 | 0 | 0 | 13 | 6 | 7 | 37 |
-| SZX | 11 | 0 | 0 | 13 | 6 | 7 | 37 |
-| MFM | 0 | 11 | 11 | 12 | 0 | 7 | 41 |
+| HKG | 10 | 0 | 0 | 12 | 5 | 6 | 33 |
+| CAN | 10 | 0 | 0 | 12 | 5 | 6 | 33 |
+| SZX | 10 | 0 | 0 | 12 | 5 | 6 | 33 |
+| MFM | 0 | 10 | 10 | 11 | 0 | 6 | 37 |
 
 - All airlines (no airline filter), nonstop only (leg f5=0), 1 adult, THB, origin BKK+DMK combined. Business dates ⊂ Economy dates (Economy and Business side by side).
 - **2D1N** round trips add Google's per-leg departure-hour window (leg f8 = earliest, f9 = latest hour, inclusive; verified live 11 Oct 2026): out leaves Bangkok 05:00–10:59, back leaves GBA 18:00–23:59, so Google's price is already a morning-out/late-back pairing.
@@ -20,7 +20,6 @@
 
 | Depart → return | Trip | Why | Economy | Business |
 |---|---|---|---|---|
-| 2026-11-24 → 2026-11-25 | 2D1N | กลางสัปดาห์ | 4 cities (MFM as 2 one-ways) | HKG/CAN/SZX |
 | 2026-12-05 → 2026-12-06 | 2D1N | วันพ่อ (หยุดยาว 5–7 ธ.ค.) | 4 cities (MFM as 2 one-ways) | – |
 | 2026-12-10 → 2026-12-11 | 2D1N | วันรัฐธรรมนูญ | 4 cities (MFM as 2 one-ways) | – |
 | 2026-12-19 → 2026-12-20 | 2D1N | สุดสัปดาห์ก่อนคริสต์มาส | 4 cities (MFM as 2 one-ways) | HKG/CAN/SZX |
@@ -31,7 +30,6 @@
 | 2027-03-13 → 2027-03-14 | 2D1N | สุดสัปดาห์ | 4 cities (MFM as 2 one-ways) | HKG/CAN/SZX |
 | 2027-04-06 → 2027-04-07 | 2D1N | วันจักรี | 4 cities (MFM as 2 one-ways) | – |
 | 2027-05-08 → 2027-05-09 | 2D1N | สุดสัปดาห์ | 4 cities (MFM as 2 one-ways) | HKG/CAN/SZX |
-| 2026-11-18 → 2026-11-20 | 3D2N | กลางสัปดาห์ | 4 cities | 4 cities |
 | 2026-12-05 → 2026-12-07 | 3D2N | วันพ่อ + ชดเชย | 4 cities | – |
 | 2026-12-10 → 2026-12-12 | 3D2N | วันรัฐธรรมนูญ (พฤ.–ส.) | 4 cities | 4 cities |
 | 2026-12-24 → 2026-12-26 | 3D2N | คริสต์มาส | 4 cities | – |

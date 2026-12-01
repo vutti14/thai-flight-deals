@@ -1,6 +1,6 @@
 {
  "_note": "GBA trade fairs 15 Oct 2026 – 30 Apr 2027 for /gba/. Routine: refresh by editing gba/make_fairs.py (check organiser sites, flip tentative->confirmed, add new), run it, then build_gba.py. rel = generic business-relevance tags (building materials / stone / furniture / decor / design); no personal data.",
- "checked": "2026-11-15",
+ "checked": "2026-12-01",
  "window": [
   "2026-10-15",
   "2027-04-30"
@@ -603,6 +603,25 @@
    "src": "https://partnernet.hktb.com/usa/en/trade_support/trade_events/conventions_exhibitions/index.html",
    "rel": [],
    "big": true
+  },
+  {
+   "id": "sz-hometex",
+   "city": "SZX",
+   "name": "Hometex Shenzhen 2027 (30th anniversary) + Shenzhen Home Design Week",
+   "th": "สิ่งทอบ้าน ผนัง พรม หิน เซรามิก สี งานดีไซน์ (B2B)",
+   "venue": "Shenzhen Convention & Exhibition Center (Futian)",
+   "start": "2027-03-07",
+   "end": "2027-03-10",
+   "industry": "Home textiles · decor · stone · ceramics · wall coverings",
+   "status": "confirmed",
+   "url": "https://www.hometexshenzhen.com/2026/11/05/hometex-shenzhen-2027-opens-pre-registration-marking-30th-anniversary/",
+   "src": "hometexshenzhen.com (organiser, release 5 Nov 2026: March 7–10, 2027) — new this round",
+   "rel": [
+    "หิน·เซรามิก",
+    "ของแต่งบ้าน",
+    "ผนัง-พรม"
+   ],
+   "big": false
   },
   {
    "id": "sz-sife",

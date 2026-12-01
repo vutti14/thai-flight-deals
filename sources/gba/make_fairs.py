@@ -1,5 +1,5 @@
 """GBA trade-fair calendar data -> fairs.json + fairs.md (routine-friendly: edit FAIRS here, re-run, rebuild build_gba.py).
-Researched 11 Oct 2026; rechecked 15 Oct, 1 Nov and 15 Nov 2026 (biweekly GBA refresh). Never invent dates: status 'confirmed' = organiser/official tourism-board listing; 'tentative' = only third-party
+Researched 11 Oct 2026; rechecked 15 Oct, 1 Nov, 15 Nov and 1 Dec 2026 (biweekly GBA refresh). Never invent dates: status 'confirmed' = organiser/official tourism-board listing; 'tentative' = only third-party
 listings or organiser pattern; 'unknown' = no dates published (start/end null, not drawn on calendar).
 rel = relevant to building materials / stone / furniture / home decor / interior design / property (generic public tag).
 big = large fair known to push GBA hotel prices + flights."""
@@ -45,6 +45,7 @@ F = [
  ("hk-vita","HKG","Vitality Living Asia + Vegetarian Food Asia","สุขภาพ อาหารมังสวิรัติ","Hong Kong","2027-02-26","2027-02-28","Health · food","confirmed",HKTB,HKTB,[],0),
  ("hk-dgp","HKG","HKTDC Hong Kong International Diamond, Gem & Pearl Show","เพชร พลอย ไข่มุก","AsiaWorld-Expo","2027-03-02","2027-03-06","Gems","confirmed",HKTB,HKTB,[],1),
  ("hk-jewel","HKG","HKTDC Hong Kong International Jewellery Show","เครื่องประดับสำเร็จรูป","HKCEC Wan Chai","2027-03-04","2027-03-08","Jewellery","confirmed",HKTB,HKTB,[],1),
+ ("sz-hometex","SZX","Hometex Shenzhen 2027 (30th anniversary) + Shenzhen Home Design Week","สิ่งทอบ้าน ผนัง พรม หิน เซรามิก สี งานดีไซน์ (B2B)","Shenzhen Convention & Exhibition Center (Futian)","2027-03-07","2027-03-10","Home textiles · decor · stone · ceramics · wall coverings","confirmed","https://www.hometexshenzhen.com/2026/11/05/hometex-shenzhen-2027-opens-pre-registration-marking-30th-anniversary/","hometexshenzhen.com (organiser, release 5 Nov 2026: March 7–10, 2027) — new this round",["หิน·เซรามิก","ของแต่งบ้าน","ผนัง-พรม"],0),
  ("sz-sife","SZX","Shenzhen International Furniture Exhibition & Creative Week (SIFE 2027)","งานเฟอร์นิเจอร์และดีไซน์เซินเจิ้น","Shenzhen Convention & Exhibition Center (Futian)","2027-03-15","2027-03-17","Furniture · design","confirmed","https://www.szcwexpo.com/","szcwexpo.com (official)",["เฟอร์นิเจอร์","ออกแบบ·ตกแต่งภายใน"],0),
  ("gz-ciff1","CAN","CIFF Guangzhou 59th – Phase 1 (Home Furniture · Homedecor · Outdoor)","งานเฟอร์นิเจอร์ใหญ่สุดในโลก เฟส 1: เฟอร์นิเจอร์บ้าน ของแต่งบ้าน เอาต์ดอร์","Canton Fair Complex Pazhou · PWTC Expo","2027-03-18","2027-03-21","Furniture · home decor","confirmed","https://www.ciff-gz.com/en/","ciff-gz.com · PR Newswire 28 Sep 2026",["เฟอร์นิเจอร์","ของแต่งบ้าน"],1),
  ("gz-cchf","CAN","Guangzhou Custom Home Furnishing Exhibition 2027","บ้านบิลท์อิน ท็อปเคาน์เตอร์ หินเทียม แผ่นหินไมโครคริสตัล วัสดุตกแต่ง","Poly World Trade Center Expo, Haizhu","2027-03-27","2027-03-30","Custom home · countertops · stone","confirmed","https://chfgz.com/en/about/summary","chfgz.com (official, 16th CCHF: 27–30 Mar 2027, Poly World Trade Center Expo)",["หิน·ท็อปเคาน์เตอร์","วัสดุตกแต่ง"],0),
@@ -62,7 +63,7 @@ fairs = [dict(zip(K, r)) for r in F]
 for f in fairs: f["big"] = bool(f["big"])
 fairs.sort(key=lambda f: (f["start"] or "9999", f["city"]))
 out = {"_note": "GBA trade fairs 15 Oct 2026 – 30 Apr 2027 for /gba/. Routine: refresh by editing gba/make_fairs.py (check organiser sites, flip tentative->confirmed, add new), run it, then build_gba.py. rel = generic business-relevance tags (building materials / stone / furniture / decor / design); no personal data.",
-       "checked": "2026-11-15", "window": ["2026-10-15", "2027-04-30"],
+       "checked": "2026-12-01", "window": ["2026-10-15", "2027-04-30"],
        "note_out_of_window": "Canton Fair 141st Phase 3 is 1–5 May 2027 (official, outside window).",
        "fairs": fairs}
 R = pathlib.Path(__file__).resolve().parent
